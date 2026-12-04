@@ -1,0 +1,4 @@
+finding_id,domain,environment,access_status,source_id,source_version,source_row,observation,hypothesis,required_evidence,verification_status,architect_decision,architect_reviewer,review_date,engage_central_reference,test_evidence_reference,knowledge_reference
+SAM-001,SAM,DEV,Pending,,,,Software installation not normalized (sample),Normalization mapping or source attributes may be incorrect,Installation and normalization evidence,HYPOTHESIS,Pending,,,,,
+CMDB-002,CMDB,DEV,Pending,,,,Duplicate CI records (sample),Identification or source precedence mismatch,IRE and source records,HYPOTHESIS,Pending,,,,,
+HAM-003,HAM,DEV,Pending,,,,Asset-CI mismatch (sample),Relationship or lifecycle synchronization issue,Asset CI and lifecycle history,HYPOTHESIS,Pending,,,,,

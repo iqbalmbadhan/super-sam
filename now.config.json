@@ -1,0 +1,6 @@
+{
+    "scope": "x_2337041_supersam",
+    "scopeId": "da6672b5d0f840039ac6bd4d54dcfa02",
+    "name": "Super SAM Power Patterner",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}
